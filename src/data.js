@@ -74,6 +74,14 @@ export const PROJECTS = [
     href: "https://nikitasapianyk.github.io/Pharma/",
   },
   {
+    type: "CryptoView",
+    image: "cryptoview.png",
+    title: "CryptoView",
+    desc: "A real-time cryptocurrency tracking dashboard displaying live market charts, price movements, and key analytics in a sleek interface.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    href: "https://nikitasapianyk.github.io/CryptoView/",
+  },
+  {
     type: "COMPANY",
     image: "web_studio.png",
     title: "WebStudio",

@@ -69,6 +69,16 @@
   }
 }
 
+.stone-hero {
+  font-family: "Inter", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.stone-hero button {
+  font: inherit;
+  letter-spacing: inherit;
+}
+
 /* =========================================================
    HEADER
 ========================================================= */
@@ -408,6 +418,9 @@ html[data-theme="light"] .stone-header.is-scrolled .stone-cta:hover {
     display: none;
   }
 }
+
+
+
 
 /* =========================================================
    HERO (камень)
@@ -879,12 +892,23 @@ html[data-theme="light"] .btn--primary:hover {
   border-top: 1px solid var(--stone-line);
 }
 
-/* ---------- Активный пункт меню — серый #737373 (обе темы) ---------- */
+/* ---------- Двойной клик по камню не выделяет слои (белое свечение) ----------
+   Двойной клик выделял слой с видео вместе с маской — получалось белое пятно. */
+.stone-hero,
+.stone-hero * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
 
-.stone-pill__link.is-active,
-.stone-menu__link.is-active,
-html[data-theme="light"] .stone-header .stone-pill__link.is-active,
-html[data-theme="light"] .stone-header.is-scrolled .stone-pill__link.is-active {
-  background: #737373;
-  color: #fff;
+.stone-hero *::selection {
+  background: transparent;
+  color: inherit;
+}
+
+.stone-hero video,
+.stone-hero__base,
+.stone-hero__reveal {
+  -webkit-user-drag: none;
+  outline: none;
 }
