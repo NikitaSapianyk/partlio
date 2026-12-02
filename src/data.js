@@ -71,7 +71,7 @@ export const PROJECTS = [
     title: "Pharma",
     desc: "A professional consulting website presenting pharmaceutical expertise and strategic solutions.",
     tags: ["HTML", "CSS", "JavaScript"],
-    href: "https://nikitasapianyk.github.io/Pharma/",
+    href: "https://ed-pharma.eu/",
   },
   {
     type: "CryptoView",
