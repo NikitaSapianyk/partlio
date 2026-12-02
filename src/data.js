@@ -58,7 +58,7 @@ export const PROJECTS = [
     href: "https://nikitasapianyk.github.io/24-forecast/",
   },
   {
-    type: "Restaurant",
+    type: "RESTAURANT",
     image: "villa_nera.png",
     title: "Villa Nera",
     desc: "An elegant restaurant landing page crafted with refined typography, warm editorial aesthetics, and a seamless table reservation flow.",
@@ -74,7 +74,7 @@ export const PROJECTS = [
     href: "https://ed-pharma.eu/",
   },
   {
-    type: "CryptoView",
+    type: "CRYPTO",
     image: "cryptoview.png",
     title: "CryptoView",
     desc: "A real-time cryptocurrency tracking dashboard displaying live market charts, price movements, and key analytics in a sleek interface.",
@@ -90,7 +90,7 @@ export const PROJECTS = [
     href: "https://nikitasapianyk.github.io/webstudio2.0/",
   },
   {
-    type: "Store",
+    type: "STORE",
     image: "ctrl_store.png",
     title: "CtrlStore",
     desc: "A modern e-commerce experience with a clear structure, smooth navigation and focused product presentation.",
